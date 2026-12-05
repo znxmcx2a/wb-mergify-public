@@ -1,2 +1,2 @@
-# wb-p7 neutral config
-queue_rules: []
+# wb-p8 E2b: public X extends public Y
+extends: wb-mergify-src-pub
