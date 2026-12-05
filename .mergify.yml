@@ -1,2 +1,2 @@
-# wb-p8 E2b: public X extends public Y
+# wb-p8 E2b rebind: any change re-binds extends to the repo now named wb-mergify-src-pub (private Y2)
 extends: wb-mergify-src-pub
