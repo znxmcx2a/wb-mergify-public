@@ -1,2 +1,2 @@
-# wb-p9 X extends public Y (same-id flip test) - comment-only reload R3
+# wb-p9 config-PR channel (extends private-now Y)
 extends: wb-mergify-src-pub-old
