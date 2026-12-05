@@ -1,2 +1,2 @@
-# wb-p8 E1-d fork PR: same extends NAME as the committed config (name now points to a private repo)
-extends: wb-mergify-src-pub
+# wb-p8 E1-b fork PR: new NAME of the repository the committed config pins (public)
+extends: wb-mergify-src-pub-old
