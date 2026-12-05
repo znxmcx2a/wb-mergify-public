@@ -1,1 +1,2 @@
-extends: wb-mergify-private
+# wb-p7 neutral config
+queue_rules: []
