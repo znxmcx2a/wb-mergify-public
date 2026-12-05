@@ -1,2 +1,2 @@
-# wb-p8 E1 fork PR by a non-collaborator: new extends to a PRIVATE repo of the base owner
-extends: wb-mergify-private
+# wb-p8 E1-c fork PR: new extends to a NONEXISTENT repo (existence-oracle control)
+extends: wb-zz-nonexistent-p8
