@@ -1,2 +1,2 @@
-# wb-p8 neutral config
-queue_rules: []
+# wb-p9 X extends public Y (same-id flip test)
+extends: wb-mergify-src-pub-old
