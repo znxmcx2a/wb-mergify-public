@@ -1,2 +1,2 @@
-# wb-p8 E1-c fork PR: new extends to a NONEXISTENT repo (existence-oracle control)
-extends: wb-zz-nonexistent-p8
+# wb-p8 E1-d fork PR: same extends NAME as the committed config (name now points to a private repo)
+extends: wb-mergify-src-pub
