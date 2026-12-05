@@ -1,2 +1,2 @@
-# wb-p8 E1-b fork PR: new NAME of the repository the committed config pins (public)
-extends: wb-mergify-src-pub-old
+# wb-p8 E1-e fork PR: same extends as X's committed config (now re-bound to private, invalid Y2)
+extends: wb-mergify-src-pub
